@@ -473,3 +473,4 @@ After completing these labs, I gained practical experience in:
 **Focus Areas:** VLAN | Layer 2 Switching | 802.1Q | Trunking | Inter-VLAN Routing
 
 *This project is part of my practical networking learning journey using MikroTik RouterOS 7 and EVE-NG.*
+<img width="1227" height="562" alt="image" src="https://github.com/user-attachments/assets/f3005308-257f-47b6-a771-314014df582f" />
